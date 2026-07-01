@@ -1,7 +1,7 @@
 # Monetary Policy Identification: Proxy-SVAR Replication & Extensions
 
-**Course**: Macroeconometrics — Tilburg University  
-**Authors**: Keienburg & Paech
+**Course**: Advanced Macroeconometrics — Tilburg University  
+**Author**: Ole Paech
 
 ## Overview
 

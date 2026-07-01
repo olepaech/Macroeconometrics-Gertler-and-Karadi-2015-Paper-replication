@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.p
+debug.log
+
+# Output (generated files)
+output/
+
+# OS
+.DS_Store
+Thumbs.db
